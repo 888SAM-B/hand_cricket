@@ -1,0 +1,5 @@
+{
+  "name": "React Hand Cricket",
+  "description": "A web-based hand cricket game where you can play against the computer. Choose to bat or bowl first, pick numbers from 1 to 6, and try to outscore your opponent to win the match.",
+  "requestFramePermissions": []
+}
